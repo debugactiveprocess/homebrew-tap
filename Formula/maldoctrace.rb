@@ -1,28 +1,28 @@
 class Maldoctrace < Formula
-  desc "Static analyzer and safe VBA emulator for malicious Office documents"
+  desc "Analyzer for malicious documents and scripts that emulates their code safely"
   homepage "https://github.com/debugactiveprocess/MaldocTrace"
-  version "0.6.0"
+  version "1.1.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/debugactiveprocess/MaldocTrace/releases/download/v0.6.0/maldocTrace_0.6.0_darwin_arm64.tar.gz"
-      sha256 "064fe4f6c6eb09f58adc867c82340f5bba764ab77418e65ba3cb96903314c4c9"
+      url "https://github.com/debugactiveprocess/MaldocTrace/releases/download/v1.1.0/maldocTrace_1.1.0_darwin_arm64.tar.gz"
+      sha256 "597502deb7fb3f8491dd2c464390a1d74d7689cb0e8546975f88d91eb25cc5ba"
     end
     on_intel do
-      url "https://github.com/debugactiveprocess/MaldocTrace/releases/download/v0.6.0/maldocTrace_0.6.0_darwin_amd64.tar.gz"
-      sha256 "9b7567df8813f50ad177c91f73de5d8a6cc4e0565425c16dcd1858639bb6b44d"
+      url "https://github.com/debugactiveprocess/MaldocTrace/releases/download/v1.1.0/maldocTrace_1.1.0_darwin_amd64.tar.gz"
+      sha256 "bc18f4ca85e315bd01e64e906a733b39ca9861e118fb67d9ea941c90e50ab9ea"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/debugactiveprocess/MaldocTrace/releases/download/v0.6.0/maldocTrace_0.6.0_linux_arm64.tar.gz"
-      sha256 "4925f17aeb2aeb6df40e0fa252904bcccf2d47088f69a75d6c661966d0e71b34"
+      url "https://github.com/debugactiveprocess/MaldocTrace/releases/download/v1.1.0/maldocTrace_1.1.0_linux_arm64.tar.gz"
+      sha256 "1cba97d10c7990e4e503d79b16770d7d0652528e0e8e59bac0ab9b0253b517e3"
     end
     on_intel do
-      url "https://github.com/debugactiveprocess/MaldocTrace/releases/download/v0.6.0/maldocTrace_0.6.0_linux_amd64.tar.gz"
-      sha256 "b760942d79911fe9697310e48916e6ccee965077e1aea913233dbbcec260a969"
+      url "https://github.com/debugactiveprocess/MaldocTrace/releases/download/v1.1.0/maldocTrace_1.1.0_linux_amd64.tar.gz"
+      sha256 "94169ff2592dc83489d098fdeef8a2a90adc26da410679263cd36670e604718a"
     end
   end
 
